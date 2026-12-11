@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 22:15",
+ "generated": "2026-12-12 00:07",
  "whatsapp": "2347044982902",
  "products": [
   {
@@ -63,6 +63,7 @@
     "studio-brand-powerops": "img/products/ZAP-K01-studio-brand-powerops.jpg",
     "studio-brand-purewaves": "img/products/ZAP-K01-studio-brand-purewaves.jpg",
     "studio-brand-serviqo": "img/products/ZAP-K01-studio-brand-serviqo.jpg",
+    "studio-family": "img/products/ZAP-K01-studio-family.jpg",
     "studio-front": "img/products/ZAP-K01-studio-front.jpg"
    },
    "status": "Preview (3D render) - sample not yet printed",
@@ -100,6 +101,9 @@
     "front": "img/products/ZAP-D04-front.jpg",
     "side": "img/products/ZAP-D04-side.jpg",
     "studio-angle": "img/products/ZAP-D04-studio-angle.jpg",
+    "studio-brand-powerops": "img/products/ZAP-D04-studio-brand-powerops.jpg",
+    "studio-brand-purewaves": "img/products/ZAP-D04-studio-brand-purewaves.jpg",
+    "studio-brand-serviqo": "img/products/ZAP-D04-studio-brand-serviqo.jpg",
     "studio-front": "img/products/ZAP-D04-studio-front.jpg"
    },
    "status": "Preview (3D render) - sample not yet printed",
@@ -142,6 +146,7 @@
     "studio-brand-powerops": "img/products/ZAP-D03-studio-brand-powerops.jpg",
     "studio-brand-purewaves": "img/products/ZAP-D03-studio-brand-purewaves.jpg",
     "studio-brand-serviqo": "img/products/ZAP-D03-studio-brand-serviqo.jpg",
+    "studio-desk-set": "img/products/ZAP-D03-studio-desk-set.jpg",
     "studio-front": "img/products/ZAP-D03-studio-front.jpg"
    },
    "status": "Preview (3D render) - sample not yet printed",
