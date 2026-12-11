@@ -1,5 +1,345 @@
 {
- "generated": "2026-12-11 17:14",
+ "generated": "2026-12-11 22:07",
  "whatsapp": "2347044982902",
- "products": []
+ "products": [
+  {
+   "id": "ZAP-K02",
+   "name": "Heart Souvenir Keyholder",
+   "category": "Corporate gifts & souvenirs",
+   "purpose": "Heart-shaped keyholder for weddings, birthdays, burials and thank-you souvenirs, with names or a message.",
+   "colours": [
+    "Black",
+    "White",
+    "Red",
+    "Gold",
+    "Orange",
+    "Green",
+    "Magenta"
+   ],
+   "customisation": "Couple names, date, \"Thank You\", \"In loving memory\"",
+   "images": {
+    "hero": "img/products/ZAP-K02-hero.jpg",
+    "hero-480": "img/products/ZAP-K02-hero-480.jpg",
+    "front": "img/products/ZAP-K02-front.jpg",
+    "side": "img/products/ZAP-K02-side.jpg"
+   },
+   "status": "Preview (3D render) - sample not yet printed",
+   "retail_ngn": 1500,
+   "w50_ngn": 900,
+   "w100_ngn": 750,
+   "w500_ngn": 600,
+   "pack": 1,
+   "min_qty": 1
+  },
+  {
+   "id": "ZAP-K01",
+   "name": "Branded Logo Keyholder",
+   "category": "Corporate gifts & souvenirs",
+   "purpose": "50 x 22 mm keyholder with your logo or name raised on the face. Giveaways, launches, staff gifts, church and school events.",
+   "colours": [
+    "Black",
+    "White",
+    "Red",
+    "Gold",
+    "Orange",
+    "Green",
+    "Magenta"
+   ],
+   "customisation": "Any name, logo text or short message; two-colour (base + lettering) on request",
+   "images": {
+    "hero": "img/products/ZAP-K01-studio-hero.jpg",
+    "hero-480": "img/products/ZAP-K01-studio-hero-480.jpg",
+    "front": "img/products/ZAP-K01-front.jpg",
+    "side": "img/products/ZAP-K01-side.jpg",
+    "top": "img/products/ZAP-K01-top.jpg",
+    "attach": "img/products/ZAP-K01-attach.jpg",
+    "cad-hero": "img/products/ZAP-K01-hero.jpg",
+    "cad-hero-480": "img/products/ZAP-K01-hero-480.jpg",
+    "studio-angle": "img/products/ZAP-K01-studio-angle.jpg",
+    "studio-brand-powerops": "img/products/ZAP-K01-studio-brand-powerops.jpg",
+    "studio-brand-purewaves": "img/products/ZAP-K01-studio-brand-purewaves.jpg",
+    "studio-brand-serviqo": "img/products/ZAP-K01-studio-brand-serviqo.jpg",
+    "studio-front": "img/products/ZAP-K01-studio-front.jpg"
+   },
+   "status": "Preview (3D render) - sample not yet printed",
+   "retail_ngn": 1500,
+   "w50_ngn": 900,
+   "w100_ngn": 750,
+   "w500_ngn": 600,
+   "pack": 1,
+   "min_qty": 1
+  },
+  {
+   "id": "ZAP-D04",
+   "name": "QR / Payment Card Stand",
+   "category": "Business display",
+   "purpose": "Counter stand that holds an A6 card: bank-transfer details, QR code, menu or price list.",
+   "colours": [
+    "Black",
+    "White",
+    "Red",
+    "Gold",
+    "Orange",
+    "Green",
+    "Magenta"
+   ],
+   "customisation": "Business name on the front; card printed with your account/QR details",
+   "images": {
+    "hero": "img/products/ZAP-D04-hero.jpg",
+    "hero-480": "img/products/ZAP-D04-hero-480.jpg",
+    "front": "img/products/ZAP-D04-front.jpg",
+    "side": "img/products/ZAP-D04-side.jpg"
+   },
+   "status": "Preview (3D render) - sample not yet printed",
+   "retail_ngn": 4500,
+   "w50_ngn": 2850,
+   "w100_ngn": 2550,
+   "w500_ngn": 2400,
+   "pack": 1,
+   "min_qty": 1
+  },
+  {
+   "id": "ZAP-D03",
+   "name": "Desk Name Plate",
+   "category": "Business display",
+   "purpose": "160 mm executive desk name plate with raised name and title. Offices, receptions, boardrooms.",
+   "colours": [
+    "Black",
+    "White",
+    "Red",
+    "Gold",
+    "Orange",
+    "Green",
+    "Magenta"
+   ],
+   "customisation": "Name, job title, company; two-colour lettering",
+   "images": {
+    "hero": "img/products/ZAP-D03-hero.jpg",
+    "hero-480": "img/products/ZAP-D03-hero-480.jpg",
+    "front": "img/products/ZAP-D03-front.jpg",
+    "side": "img/products/ZAP-D03-side.jpg",
+    "top": "img/products/ZAP-D03-top.jpg",
+    "attach": "img/products/ZAP-D03-attach.jpg"
+   },
+   "status": "Preview (3D render) - sample not yet printed",
+   "retail_ngn": 12000,
+   "w50_ngn": 11350,
+   "w100_ngn": 10200,
+   "w500_ngn": 9450,
+   "pack": 1,
+   "min_qty": 1
+  },
+  {
+   "id": "ZAP-D01",
+   "name": "Business Card Holder",
+   "category": "Business display",
+   "purpose": "Desk card holder with the company name on the front lip. Reception desks, offices, exhibition stands.",
+   "colours": [
+    "Black",
+    "White",
+    "Red",
+    "Gold",
+    "Orange",
+    "Green",
+    "Magenta"
+   ],
+   "customisation": "Company name or logo text on the front",
+   "images": {
+    "hero": "img/products/ZAP-D01-studio-hero.jpg",
+    "hero-480": "img/products/ZAP-D01-studio-hero-480.jpg",
+    "front": "img/products/ZAP-D01-front.jpg",
+    "side": "img/products/ZAP-D01-side.jpg",
+    "top": "img/products/ZAP-D01-top.jpg",
+    "attach": "img/products/ZAP-D01-attach.jpg",
+    "cad-hero": "img/products/ZAP-D01-hero.jpg",
+    "cad-hero-480": "img/products/ZAP-D01-hero-480.jpg",
+    "studio-angle": "img/products/ZAP-D01-studio-angle.jpg",
+    "studio-brand-powerops": "img/products/ZAP-D01-studio-brand-powerops.jpg",
+    "studio-brand-purewaves": "img/products/ZAP-D01-studio-brand-purewaves.jpg",
+    "studio-brand-serviqo": "img/products/ZAP-D01-studio-brand-serviqo.jpg",
+    "studio-front": "img/products/ZAP-D01-studio-front.jpg"
+   },
+   "status": "Preview (3D render) - sample not yet printed",
+   "retail_ngn": 6000,
+   "w50_ngn": 4150,
+   "w100_ngn": 3750,
+   "w500_ngn": 3500,
+   "pack": 1,
+   "min_qty": 1
+  },
+  {
+   "id": "ZAP-D02",
+   "name": "Table Number Stand",
+   "category": "Events",
+   "purpose": "Free-standing table number (100 mm) for weddings, galas, restaurants and hotels. Sold in numbered sets.",
+   "colours": [
+    "Black",
+    "White",
+    "Red",
+    "Gold",
+    "Orange",
+    "Green",
+    "Magenta"
+   ],
+   "customisation": "Any numbers, event name or couple initials at the foot",
+   "images": {
+    "hero": "img/products/ZAP-D02-hero.jpg",
+    "hero-480": "img/products/ZAP-D02-hero-480.jpg",
+    "front": "img/products/ZAP-D02-front.jpg",
+    "side": "img/products/ZAP-D02-side.jpg",
+    "top": "img/products/ZAP-D02-top.jpg",
+    "attach": "img/products/ZAP-D02-attach.jpg"
+   },
+   "status": "Preview (3D render) - sample not yet printed",
+   "retail_ngn": 6000,
+   "w50_ngn": 3950,
+   "w100_ngn": 3550,
+   "w500_ngn": 3300,
+   "pack": 1,
+   "min_qty": 1
+  },
+  {
+   "id": "ZAP-P02",
+   "name": "Amara Signature Case (Galaxy Z Fold5)",
+   "category": "Phone accessories",
+   "purpose": "Premium personalised Fold5 case: fit-tested on a real Fold5. Name, message or scripture line.",
+   "colours": [
+    "Black/Gold",
+    "Red/Gold",
+    "Black/Red"
+   ],
+   "customisation": "Name, message or scripture line; logo upload",
+   "images": {
+    "hero": "img/products/ZAP-P02-hero.jpg",
+    "hero-480": "img/products/ZAP-P02-hero-480.jpg",
+    "front": "img/products/ZAP-P02-front.jpg",
+    "side": "img/products/ZAP-P02-side.jpg"
+   },
+   "status": "Preview (3D render) - sample not yet printed",
+   "retail_ngn": 25000,
+   "w50_ngn": 15000,
+   "w100_ngn": 12500,
+   "w500_ngn": 10000,
+   "pack": 1,
+   "min_qty": 1
+  },
+  {
+   "id": "ZAP-P01",
+   "name": "Phone Stand",
+   "category": "Phone accessories",
+   "purpose": "Desk phone stand with cable slot (charge while standing). Fits all phones incl. foldables.",
+   "colours": [
+    "Black",
+    "White",
+    "Red",
+    "Gold",
+    "Orange",
+    "Green",
+    "Magenta"
+   ],
+   "customisation": "Name or brand on the ledge",
+   "images": {
+    "hero": "img/products/ZAP-P01-hero.jpg",
+    "hero-480": "img/products/ZAP-P01-hero-480.jpg",
+    "front": "img/products/ZAP-P01-front.jpg",
+    "side": "img/products/ZAP-P01-side.jpg",
+    "top": "img/products/ZAP-P01-top.jpg",
+    "attach": "img/products/ZAP-P01-attach.jpg"
+   },
+   "status": "Preview (3D render) - sample not yet printed",
+   "retail_ngn": 5000,
+   "w50_ngn": 4350,
+   "w100_ngn": 3950,
+   "w500_ngn": 3650,
+   "pack": 1,
+   "min_qty": 1
+  },
+  {
+   "id": "ZAP-H01",
+   "name": "Door Stopper Wedge",
+   "category": "Household",
+   "purpose": "125 mm non-slip ribbed wedge. Holds doors open; colour-matched to the room.",
+   "colours": [
+    "Black",
+    "White",
+    "Red",
+    "Gold",
+    "Orange",
+    "Green",
+    "Magenta"
+   ],
+   "customisation": "Name or logo on the side",
+   "images": {
+    "hero": "img/products/ZAP-H01-hero.jpg",
+    "hero-480": "img/products/ZAP-H01-hero-480.jpg",
+    "front": "img/products/ZAP-H01-front.jpg",
+    "side": "img/products/ZAP-H01-side.jpg"
+   },
+   "status": "Preview (3D render) - sample not yet printed",
+   "retail_ngn": 5000,
+   "w50_ngn": 5000,
+   "w100_ngn": 4500,
+   "w500_ngn": 4150,
+   "pack": 1,
+   "min_qty": 1
+  },
+  {
+   "id": "ZAP-H04",
+   "name": "Desk Cable Clip (3-way)",
+   "category": "Household",
+   "purpose": "Holds 3 charging cables at the desk edge (adhesive pad, cables up to 6 mm).",
+   "colours": [
+    "Black",
+    "White",
+    "Red",
+    "Gold",
+    "Orange",
+    "Green",
+    "Magenta"
+   ],
+   "customisation": "Colour packs; logo on bulk orders",
+   "images": {
+    "hero": "img/products/ZAP-H04-hero.jpg",
+    "hero-480": "img/products/ZAP-H04-hero-480.jpg",
+    "front": "img/products/ZAP-H04-front.jpg",
+    "side": "img/products/ZAP-H04-side.jpg"
+   },
+   "status": "Preview (3D render) - sample not yet printed",
+   "retail_ngn": 1000,
+   "w50_ngn": 650,
+   "w100_ngn": 600,
+   "w500_ngn": 550,
+   "pack": 1,
+   "min_qty": 1
+  },
+  {
+   "id": "ZAP-H02",
+   "name": "Wall Hook (screw-on)",
+   "category": "Household",
+   "purpose": "Screw-on wall hook for bags, towels, keys and clothes. Countersunk holes.",
+   "colours": [
+    "Black",
+    "White",
+    "Red",
+    "Gold",
+    "Orange",
+    "Green",
+    "Magenta"
+   ],
+   "customisation": "Colour to match; logo on request",
+   "images": {
+    "hero": "img/products/ZAP-H02-hero.jpg",
+    "hero-480": "img/products/ZAP-H02-hero-480.jpg",
+    "front": "img/products/ZAP-H02-front.jpg",
+    "side": "img/products/ZAP-H02-side.jpg"
+   },
+   "status": "Preview (3D render) - sample not yet printed",
+   "retail_ngn": 2500,
+   "w50_ngn": 2450,
+   "w100_ngn": 2200,
+   "w500_ngn": 2050,
+   "pack": 1,
+   "min_qty": 1
+  }
+ ]
 }
